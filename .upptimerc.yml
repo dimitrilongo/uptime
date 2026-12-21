@@ -5,8 +5,6 @@ user-agent: dimitrilongo
 sites:
   - name: Lexolia
     url: https://www.lexolia.com
-  - name: Lexolia APP
-    url: https://app.lexolia.com
   - name: Lexolia CRM
     url: https://crm.lexolia.com
 status-website:
