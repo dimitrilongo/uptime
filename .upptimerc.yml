@@ -23,10 +23,6 @@ status-website:
       href: /
     - title: Lexolia
       href: https://lexolia.com
-    - title: Lexolia App
-      href: https://app.lexolia.com
-    - title: Lexolia CRM
-      href: https://crm.lexolia.com
 # Upptime also supports notifications, assigning issues, and more
 # See https://upptime.js.org/docs/configuration
 i18n:
