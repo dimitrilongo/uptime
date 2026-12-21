@@ -7,6 +7,8 @@ sites:
     url: https://www.lexolia.com
   - name: Lexolia CRM
     url: https://crm.lexolia.com
+  - name: Lexolia MCP
+    url: https://mcp.lexolia.com/server/mcp/catalogue
 status-website:
   # Add your custom domain name, or remove the `cname` line if you don't have a domain
   # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
