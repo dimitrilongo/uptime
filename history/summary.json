@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.lexolia.com.ico",
     "slug": "lexolia",
     "status": "up",
-    "uptime": "6.43%",
+    "uptime": "6.58%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "28.33%",
-    "uptimeYear": "2.52%",
-    "time": 1267,
-    "timeDay": 508,
-    "timeWeek": 654,
-    "timeMonth": 737,
-    "timeYear": 737,
+    "uptimeMonth": "31.62%",
+    "uptimeYear": "2.79%",
+    "time": 1260,
+    "timeDay": 509,
+    "timeWeek": 637,
+    "timeMonth": 722,
+    "timeYear": 722,
     "dailyMinutesDown": {
       "2026-12-21": 1157,
       "2026-12-20": 1440,
@@ -369,8 +369,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -384,11 +383,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1163,
-    "timeDay": 770,
-    "timeWeek": 932,
-    "timeMonth": 945,
-    "timeYear": 945,
+    "time": 1157,
+    "timeDay": 715,
+    "timeWeek": 895,
+    "timeMonth": 929,
+    "timeYear": 929,
     "dailyMinutesDown": {}
   },
   {
@@ -402,11 +401,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 3720,
-    "timeDay": 4281,
-    "timeWeek": 3770,
-    "timeMonth": 3720,
-    "timeYear": 3720,
+    "time": 3684,
+    "timeDay": 3285,
+    "timeWeek": 3536,
+    "timeMonth": 3684,
+    "timeYear": 3684,
     "dailyMinutesDown": {}
   }
 ]
